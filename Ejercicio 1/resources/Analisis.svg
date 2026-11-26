@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2000" viewBox="0 0 1400 2000">
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #172b45; }
+      .title { fill: #fff; font-size: 30px; font-weight: 700; }
+      .subtitle { fill: #c9d9ed; font-size: 16px; }
+      .step { font-size: 18px; font-weight: 700; }
+      .label { font-size: 15px; font-weight: 700; }
+      .body { font-size: 14px; }
+      .small { font-size: 12px; }
+      .tiny { font-size: 11px; }
+      .cardtitle { font-size: 17px; font-weight: 700; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 12px; }
+      .muted { fill: #60728a; }
+      .green { fill: #087b62; }
+      .white { fill: #fff; }
+    </style>
+  </defs>
+  <rect width="1400" height="2000" fill="#e8eef6"/>
+  <rect x="28" y="26" width="1344" height="1948" rx="18" fill="#fff" stroke="#9eafc3" stroke-width="2"/>
+  <rect x="48" y="46" width="1304" height="104" rx="12" fill="#123b63"/>
+  <path d="M48 132h1304v18H48z" fill="#0b2a48"/>
+  <rect x="72" y="75" width="24" height="24" rx="5" fill="#54c5a5"/>
+  <path d="M79 69h24v24H79z" fill="#79aaf1" opacity=".9"/>
+  <text x="116" y="88" class="title">SERVICIO DE DELIVERY DE COMIDA RÁPIDA</text>
+  <text x="117" y="119" class="subtitle">Análisis y diseño de clases · Polimorfismo por herencia</text>
+  <rect x="1174" y="61" width="150" height="36" rx="9" fill="#1b4d7c" stroke="#487eb0" stroke-width="1.5"/>
+  <text x="1249" y="84" text-anchor="middle" class="label white">26/11/2026</text>
+  <text x="1324" y="121" text-anchor="end" class="small white">UML · Modelo / Control</text>
+
+  <circle cx="78" cy="187" r="15" fill="#e05050"/>
+  <text x="78" y="192" text-anchor="middle" class="label white">1</text>
+  <text x="104" y="193" class="step">TABULACIÓN DE DATOS (CORRIDA EN FRÍO)</text>
+  <rect x="70" y="211" width="1260" height="235" rx="9" fill="#fff" stroke="#bdcadd"/>
+  <path d="M70 220a9 9 0 0 1 9-9h1242a9 9 0 0 1 9 9v43H70z" fill="#e9f0f8"/>
+  <path d="M70 263h1260M70 309h1260M70 355h1260M70 401h1260" stroke="#d7e0eb"/>
+  <path d="M70 309h1260v46H70zM70 401h1260v45H70z" fill="#f7f9fc"/>
+  <path d="M210 211v235M340 211v235M460 211v235M740 211v235M930 211v235M1145 211v235" stroke="#d7e0eb"/>
+  <text x="140" y="239" text-anchor="middle" class="small" font-weight="700">numeroGuia</text>
+  <text x="275" y="239" text-anchor="middle" class="small" font-weight="700">montoPedido</text>
+  <text x="400" y="239" text-anchor="middle" class="small" font-weight="700">tipo</text>
+  <text x="600" y="239" text-anchor="middle" class="small" font-weight="700">condiciones</text>
+  <text x="835" y="231" text-anchor="middle" class="small" font-weight="700">costoEnvio</text>
+  <text x="835" y="249" text-anchor="middle" class="tiny muted">getter · costo calculado</text>
+  <text x="1037" y="231" text-anchor="middle" class="small" font-weight="700">tiempoEstimado()</text>
+  <text x="1037" y="249" text-anchor="middle" class="tiny muted">minutos</text>
+  <text x="1237" y="231" text-anchor="middle" class="small" font-weight="700">propinaRecibida</text>
+  <text x="1237" y="249" text-anchor="middle" class="tiny muted">solo Moto (informativo)</text>
+  <g class="small">
+    <text x="140" y="291" text-anchor="middle">G101</text><text x="275" y="291" text-anchor="middle">$30.00</text><text x="400" y="291" text-anchor="middle">Moto</text><text x="600" y="291" text-anchor="middle">4 km · pedido &gt; $25</text><text x="835" y="291" text-anchor="middle" class="green" font-weight="700">$2.50</text><text x="1037" y="291" text-anchor="middle">14 min</text><text x="1237" y="291" text-anchor="middle">$2.00</text>
+    <text x="140" y="337" text-anchor="middle">G102</text><text x="275" y="337" text-anchor="middle">$15.00</text><text x="400" y="337" text-anchor="middle">Bici</text><text x="600" y="337" text-anchor="middle">bolsa: Sí · hora pico: Sí</text><text x="835" y="337" text-anchor="middle" class="green" font-weight="700">$4.25</text><text x="1037" y="337" text-anchor="middle">29 min</text><text x="1237" y="337" text-anchor="middle">—</text>
+    <text x="140" y="383" text-anchor="middle">G103</text><text x="275" y="383" text-anchor="middle">$18.00</text><text x="400" y="383" text-anchor="middle">Moto</text><text x="600" y="383" text-anchor="middle">6 km</text><text x="835" y="383" text-anchor="middle" class="green" font-weight="700">$5.00</text><text x="1037" y="383" text-anchor="middle">19 min</text><text x="1237" y="383" text-anchor="middle">$1.00</text>
+    <text x="140" y="429" text-anchor="middle">G104</text><text x="275" y="429" text-anchor="middle">$12.00</text><text x="400" y="429" text-anchor="middle">Bici</text><text x="600" y="429" text-anchor="middle">bolsa: No · hora pico: Sí</text><text x="835" y="429" text-anchor="middle" class="green" font-weight="700">$3.25</text><text x="1037" y="429" text-anchor="middle">27 min</text><text x="1237" y="429" text-anchor="middle">—</text>
+  </g>
+
+  <circle cx="78" cy="482" r="15" fill="#e05050"/>
+  <text x="78" y="487" text-anchor="middle" class="label white">2</text>
+  <text x="104" y="488" class="step">REQUERIMIENTOS DEL SISTEMA</text>
+  <g>
+    <rect x="70" y="506" width="400" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="500" y="506" width="400" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="930" y="506" width="400" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="70" y="570" width="400" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="500" y="570" width="400" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="930" y="570" width="400" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <text x="90" y="539" class="small">R1. Costo de envío por guía.</text><text x="450" y="539" text-anchor="end" class="label green">4 costos</text>
+    <text x="520" y="539" class="small">R2. Total recaudado en Moto.</text><text x="880" y="539" text-anchor="end" class="label green">$7.50</text>
+    <text x="950" y="539" class="small">R3. Total recaudado en Bici.</text><text x="1310" y="539" text-anchor="end" class="label green">$7.50</text>
+    <text x="90" y="603" class="small">R4. Promedio general del costo.</text><text x="450" y="603" text-anchor="end" class="label green">$3.75</text>
+    <text x="520" y="603" class="small">R5. Tiempo promedio de entrega.</text><text x="880" y="603" text-anchor="end" class="label green">22.25 min</text>
+    <text x="950" y="603" class="small">R6. Mayor propina de Moto.</text><text x="1310" y="603" text-anchor="end" class="label green">$2.00</text>
+  </g>
+
+  <circle cx="78" cy="662" r="15" fill="#e05050"/>
+  <text x="78" y="667" text-anchor="middle" class="label white">3</text>
+  <text x="104" y="668" class="step">DISEÑO DE CLASES (UML) Y POLIMORFISMO</text>
+
+  <g>
+    <rect x="330" y="696" width="740" height="216" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M342 696h716a12 12 0 0 1 12 12v34H330v-34a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="365" y="726" class="cardtitle">MEnvio (Clase base abstracta)</text>
+    <path d="M330 742h740M330 822h740" stroke="#c6d3e2"/>
+    <text x="353" y="768" class="small">- _numeroGuia: string</text>
+    <text x="353" y="791" class="small">- _montoPedido: number</text>
+    <text x="675" y="768" class="small">+ costoEnvio: number = 2</text>
+    <text x="675" y="791" class="small"># tiempoBase: number = 10</text>
+    <text x="353" y="849" class="small">+ constructor(numeroGuia, montoPedido)</text>
+    <text x="353" y="876" class="small">+ abstract tiempoEstimado(): number</text>
+    <path d="M380 1004v-35h320v-39M1020 1004v-35H700" fill="none" stroke="#7186a1" stroke-width="2"/>
+    <path d="M700 912l-12 18h24z" fill="#fff" stroke="#7186a1" stroke-width="2"/>
+
+    <rect x="70" y="1004" width="620" height="254" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M82 1004h596a12 12 0 0 1 12 12v35H70v-35a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="100" y="1035" class="cardtitle">MMoto (hereda de MEnvio)</text>
+    <path d="M70 1051h620M70 1108h620" stroke="#c6d3e2"/>
+    <text x="94" y="1085" class="small">- _distancia: number  ·  - _propinaRecibida: number</text>
+    <text x="94" y="1132" class="small">+ constructor(numeroGuia, montoPedido, distancia, propinaRecibida)</text>
+    <text x="94" y="1156" class="small">+ costoEnvio: number  ·  + tiempoEstimado(): number</text>
+    <text x="94" y="1186" class="mono green">costoEnvio = super.costoEnvio + distancia * 0.5</text>
+    <text x="94" y="1209" class="mono green">si montoPedido &gt; 25: costoEnvio -= 1.5</text>
+    <text x="94" y="1238" class="mono">tiempoEstimado() = tiempoBase + distancia * 1.5; si montoPedido &gt; 25: -= 2</text>
+
+    <rect x="710" y="1004" width="620" height="254" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M722 1004h596a12 12 0 0 1 12 12v35H710v-35a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="740" y="1035" class="cardtitle">MBici (hereda de MEnvio)</text>
+    <path d="M710 1051h620M710 1108h620" stroke="#c6d3e2"/>
+    <text x="734" y="1085" class="small">- _bolsaTermica: boolean  ·  - _horaPico: boolean</text>
+    <text x="734" y="1132" class="small">+ constructor(numeroGuia, montoPedido, bolsaTermica, horaPico)</text>
+    <text x="734" y="1156" class="small">+ costoEnvio: number  ·  + tiempoEstimado(): number</text>
+    <text x="734" y="1186" class="mono green">costoEnvio = super.costoEnvio + (bolsaTermica ? 1 : 0) + (horaPico ? 1.25 : 0)</text>
+    <text x="734" y="1212" class="mono">tiempoEstimado() = tiempoBase + 12 + (horaPico ? 5 : 0) + (bolsaTermica ? 2 : 0)</text>
+    <text x="734" y="1240" class="tiny muted">Ambas subclases redefinen costoEnvio y tiempoEstimado().</text>
+
+    <rect x="70" y="1294" width="1260" height="194" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M82 1294h1236a12 12 0 0 1 12 12v36H70v-36a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="100" y="1325" class="cardtitle">MDelivery (acumulador y reporte)</text>
+    <path d="M70 1342h1260M70 1410h1260" stroke="#c6d3e2"/>
+    <text x="94" y="1368" class="small">- acRecaudadoMoto: number = 0  ·  acRecaudadoBici: number = 0  ·  acCostoEnvios: number = 0</text>
+    <text x="94" y="1392" class="small">- acTiempoEstimado: number = 0  ·  cntEnvios: number = 0  ·  mayorPropinaRecibidaMoto: number = 0</text>
+    <text x="94" y="1438" class="small">+ constructor()  ·  + procesar(envio: MEnvio): void  ·  + totalMoto(): number  ·  + totalBici(): number</text>
+    <text x="94" y="1465" class="small">+ promedioGeneral(): number  ·  + tiempoPromedio(): number  ·  + mayorPropinaMoto(): number</text>
+  </g>
+
+  <rect x="70" y="1510" width="800" height="255" rx="12" fill="#f2fbf5" stroke="#81d79f" stroke-width="2"/>
+  <text x="94" y="1543" class="label green">POLIMORFISMO · MDelivery.procesar(envio: MEnvio)</text>
+  <path d="M94 1557h750" stroke="#b2e8c1"/>
+  <text x="95" y="1585" class="mono">costo = envio.costoEnvio;  tiempo = envio.tiempoEstimado()</text>
+  <text x="95" y="1613" class="mono">acCostoEnvios += costo;  acTiempoEstimado += tiempo;  cntEnvios++</text>
+  <text x="95" y="1644" class="mono">si envio instanceof MMoto: acRecaudadoMoto += costo; max(mayorPropinaRecibidaMoto)</text>
+  <text x="95" y="1672" class="mono">sino si envio instanceof MBici: acRecaudadoBici += costo</text>
+  <text x="95" y="1704" class="small">La clase concreta (MMoto o MBici) determina costoEnvio y tiempoEstimado().</text>
+  <text x="95" y="1736" class="tiny muted">MEnvio es abstracta; promedioGeneral() y tiempoPromedio() retornan 0 si cntEnvios === 0.</text>
+
+  <rect x="890" y="1510" width="440" height="255" rx="12" fill="#f7f9fc" stroke="#bdcadd"/>
+  <text x="914" y="1543" class="label">CÁLCULOS DE LA MUESTRA</text>
+  <path d="M914 1557h392" stroke="#d4deea"/>
+  <text x="914" y="1585" class="small">Moto: 2.50 + 5.00</text><text x="1306" y="1585" text-anchor="end" class="small green" font-weight="700">= $7.50</text>
+  <text x="914" y="1615" class="small">Bici: 4.25 + 3.25</text><text x="1306" y="1615" text-anchor="end" class="small green" font-weight="700">= $7.50</text>
+  <text x="914" y="1645" class="small">Costo medio: 15.00 / 4</text><text x="1306" y="1645" text-anchor="end" class="small green" font-weight="700">= $3.75</text>
+  <text x="914" y="1675" class="small">Tiempo medio: 89 / 4</text><text x="1306" y="1675" text-anchor="end" class="small green" font-weight="700">= 22.25 min</text>
+  <text x="914" y="1724" class="small muted">Propinas ilustrativas: $2 y $1 en Moto.</text>
+  <text x="914" y="1746" class="small muted">La propina no forma parte del costo.</text>
+
+  <rect x="70" y="1783" width="1260" height="136" rx="12" fill="#f7f9fc" stroke="#bdcadd"/>
+  <text x="94" y="1815" class="label">FLUJO DE CONTROL E INTERFAZ</text>
+  <path d="M94 1828h1212" stroke="#d4deea"/>
+  <text x="94" y="1854" class="small">1. CEnvio crea MMoto o MBici según el tipo seleccionado.</text>
+  <text x="94" y="1880" class="small">2. CDelivery entrega el objeto como MEnvio al modelo y reporta costo, tiempo y acumulados.</text>
+  <text x="94" y="1906" class="small muted">Formularios HTML plano y Bootstrap; distancia/propina para Moto, bolsa/hora pico para Bici.</text>
+  <text x="70" y="1946" class="tiny muted">Análisis derivado de las clases y reglas implementadas en src/models y src/controllers.</text>
+  <text x="1330" y="1946" text-anchor="end" class="tiny muted">Programación Orientada a Objetos · Polimorfismo</text>
+</svg>

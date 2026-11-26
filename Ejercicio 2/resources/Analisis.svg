@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2000" viewBox="0 0 1400 2000">
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #172b45; }
+      .title { fill: #fff; font-size: 30px; font-weight: 700; }
+      .subtitle { fill: #c9d9ed; font-size: 16px; }
+      .step { font-size: 18px; font-weight: 700; }
+      .label { font-size: 15px; font-weight: 700; }
+      .body { font-size: 14px; }
+      .small { font-size: 12px; }
+      .tiny { font-size: 11px; }
+      .cardtitle { font-size: 17px; font-weight: 700; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 13px; }
+      .muted { fill: #60728a; }
+      .green { fill: #087b62; }
+      .white { fill: #fff; }
+    </style>
+  </defs>
+  <rect width="1400" height="2000" fill="#e8eef6"/>
+  <rect x="28" y="26" width="1344" height="1948" rx="18" fill="#fff" stroke="#9eafc3" stroke-width="2"/>
+  <rect x="48" y="46" width="1304" height="104" rx="12" fill="#123b63"/>
+  <path d="M48 132h1304v18H48z" fill="#0b2a48"/>
+  <rect x="72" y="75" width="24" height="24" rx="5" fill="#54c5a5"/>
+  <path d="M79 69h24v24H79z" fill="#79aaf1" opacity=".9"/>
+  <text x="116" y="88" class="title">CONVENCIÓN DE COSPLAY Y CULTURA POP</text>
+  <text x="117" y="119" class="subtitle">Análisis y diseño de clases · Polimorfismo por herencia</text>
+  <rect x="1174" y="61" width="150" height="36" rx="9" fill="#1b4d7c" stroke="#487eb0" stroke-width="1.5"/>
+  <text x="1249" y="84" text-anchor="middle" class="label white">26/11/2026</text>
+  <text x="1324" y="121" text-anchor="end" class="small white">UML · Modelo / Control</text>
+
+  <circle cx="78" cy="187" r="15" fill="#e05050"/>
+  <text x="78" y="192" text-anchor="middle" class="label white">1</text>
+  <text x="104" y="193" class="step">TABULACIÓN DE DATOS (CORRIDA EN FRÍO)</text>
+  <rect x="70" y="211" width="1260" height="219" rx="9" fill="#fff" stroke="#bdcadd"/>
+  <path d="M70 220a9 9 0 0 1 9-9h1242a9 9 0 0 1 9 9v35H70z" fill="#e9f0f8"/>
+  <path d="M70 255h1260M70 299h1260M70 343h1260M70 387h1260" stroke="#d7e0eb"/>
+  <path d="M70 299h1260v44H70zM70 387h1260v43H70z" fill="#f7f9fc"/>
+  <path d="M226 211v219M406 211v219M566 211v219M806 211v219M1001 211v219M1166 211v219" stroke="#d7e0eb"/>
+  <text x="148" y="239" text-anchor="middle" class="small" font-weight="700">cedula</text>
+  <text x="316" y="239" text-anchor="middle" class="small" font-weight="700">nombre</text>
+  <text x="486" y="239" text-anchor="middle" class="small" font-weight="700">tipo</text>
+  <text x="686" y="239" text-anchor="middle" class="small" font-weight="700">condición</text>
+  <text x="903" y="239" text-anchor="middle" class="small" font-weight="700">pago</text>
+  <text x="1083" y="239" text-anchor="middle" class="small" font-weight="700">ticketsSorteo()</text>
+  <text x="1248" y="239" text-anchor="middle" class="small" font-weight="700">regla aplicada</text>
+  <g class="small">
+    <text x="148" y="282" text-anchor="middle">28444555</text><text x="316" y="282" text-anchor="middle">Valeria</text><text x="486" y="282" text-anchor="middle">Cosplayer</text><text x="686" y="282" text-anchor="middle">grupal: Sí</text><text x="903" y="282" text-anchor="middle" class="green" font-weight="700">$4.50</text><text x="1083" y="282" text-anchor="middle">6</text><text x="1248" y="282" text-anchor="middle">grupal</text>
+    <text x="148" y="326" text-anchor="middle">29666777</text><text x="316" y="326" text-anchor="middle">Mateo</text><text x="486" y="326" text-anchor="middle">Visitante</text><text x="686" y="326" text-anchor="middle">preventa: No</text><text x="903" y="326" text-anchor="middle" class="green" font-weight="700">$10.00</text><text x="1083" y="326" text-anchor="middle">1</text><text x="1248" y="326" text-anchor="middle">precio regular</text>
+    <text x="148" y="370" text-anchor="middle">30888999</text><text x="316" y="370" text-anchor="middle">Camila</text><text x="486" y="370" text-anchor="middle">Cosplayer</text><text x="686" y="370" text-anchor="middle">grupal: No</text><text x="903" y="370" text-anchor="middle" class="green" font-weight="700">$6.00</text><text x="1083" y="370" text-anchor="middle">4</text><text x="1248" y="370" text-anchor="middle">individual</text>
+    <text x="148" y="414" text-anchor="middle">27111333</text><text x="316" y="414" text-anchor="middle">Andrés</text><text x="486" y="414" text-anchor="middle">Visitante</text><text x="686" y="414" text-anchor="middle">preventa: Sí</text><text x="903" y="414" text-anchor="middle" class="green" font-weight="700">$8.00</text><text x="1083" y="414" text-anchor="middle">3</text><text x="1248" y="414" text-anchor="middle">descuento preventa</text>
+  </g>
+
+  <circle cx="78" cy="466" r="15" fill="#e05050"/>
+  <text x="78" y="471" text-anchor="middle" class="label white">2</text>
+  <text x="104" y="472" class="step">REQUERIMIENTOS DEL SISTEMA</text>
+  <g>
+    <rect x="70" y="490" width="620" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="710" y="490" width="620" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="70" y="554" width="620" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <rect x="710" y="554" width="620" height="54" rx="9" fill="#f2fbf8" stroke="#bce9dc"/>
+    <text x="92" y="523" class="body">R1. Calcular el pago individual de cada asistente.</text>
+    <text x="670" y="523" text-anchor="end" class="label green">4 pagos</text>
+    <text x="732" y="523" class="body">R2. Total recaudado en taquilla.</text>
+    <text x="1310" y="523" text-anchor="end" class="label green">$28.50</text>
+    <text x="92" y="587" class="body">R3. Promedio pagado por Cosplayers (si no hay, 0).</text>
+    <text x="670" y="587" text-anchor="end" class="label green">$5.25</text>
+    <text x="732" y="587" class="body">R4. Total de tickets de sorteo emitidos.</text>
+    <text x="1310" y="587" text-anchor="end" class="label green">14 tickets</text>
+  </g>
+
+  <circle cx="78" cy="646" r="15" fill="#e05050"/>
+  <text x="78" y="651" text-anchor="middle" class="label white">3</text>
+  <text x="104" y="652" class="step">DISEÑO DE CLASES (UML) Y POLIMORFISMO</text>
+
+  <g>
+    <rect x="330" y="680" width="740" height="211" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M342 680h716a12 12 0 0 1 12 12v34H330v-34a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="365" y="710" class="cardtitle">MAsistente (Clase base)</text>
+    <path d="M330 726h740M330 806h740" stroke="#c6d3e2"/>
+    <text x="353" y="752" class="small">- _nombre: string</text>
+    <text x="353" y="775" class="small">- _cedula: number</text>
+    <text x="675" y="752" class="small">- _tipo: "Visitante" | "Cosplayer"</text>
+    <text x="353" y="833" class="small">+ constructor(nombre, cedula, tipo)</text>
+    <text x="353" y="856" class="small">+ pago: number = 0  ·  + ticketsSorteo(): number = 1</text>
+    <path d="M380 986v-35h320v-39M1020 986v-35H700" fill="none" stroke="#7186a1" stroke-width="2"/>
+    <path d="M700 891l-12 18h24z" fill="#fff" stroke="#7186a1" stroke-width="2"/>
+
+    <rect x="70" y="986" width="620" height="228" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M82 986h596a12 12 0 0 1 12 12v35H70v-35a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="100" y="1017" class="cardtitle">MVisitante (hereda de MAsistente)</text>
+    <path d="M70 1033h620M70 1088h620" stroke="#c6d3e2"/>
+    <text x="94" y="1067" class="small">- _preventa: boolean</text>
+    <text x="94" y="1118" class="small">+ constructor(nombre, cedula, preventa)</text>
+    <text x="94" y="1143" class="small">+ pago: number  ·  + ticketsSorteo(): number</text>
+    <text x="94" y="1174" class="mono green">pago = preventa ? 8 : 10</text>
+    <text x="94" y="1198" class="mono">ticketsSorteo() = super.ticketsSorteo() + (preventa ? 2 : 0)</text>
+
+    <rect x="710" y="986" width="620" height="228" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M722 986h596a12 12 0 0 1 12 12v35H710v-35a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="740" y="1017" class="cardtitle">MCosplayer (hereda de MAsistente)</text>
+    <path d="M710 1033h620M710 1088h620" stroke="#c6d3e2"/>
+    <text x="734" y="1067" class="small">- _grupal: boolean</text>
+    <text x="734" y="1118" class="small">+ constructor(nombre, cedula, grupal)</text>
+    <text x="734" y="1143" class="small">+ pago: number  ·  + ticketsSorteo(): number</text>
+    <text x="734" y="1174" class="mono green">pago = grupal ? 4.5 : 6</text>
+    <text x="734" y="1198" class="mono">ticketsSorteo() = super.ticketsSorteo() + 3 + (grupal ? 2 : 0)</text>
+
+    <rect x="70" y="1250" width="1260" height="190" rx="12" fill="#fff" stroke="#7690ad" stroke-width="2"/>
+    <path d="M82 1250h1236a12 12 0 0 1 12 12v36H70v-36a12 12 0 0 1 12-12z" fill="#e8eef7"/>
+    <text x="100" y="1281" class="cardtitle">MConvencion (acumulador y reporte)</text>
+    <path d="M70 1298h1260M70 1362h1260" stroke="#c6d3e2"/>
+    <text x="94" y="1324" class="small">- acRecaudado: number = 0  ·  acPagoCosplayers: number = 0</text>
+    <text x="94" y="1347" class="small">- cntCosplayers: number = 0  ·  acTicketsSorteo: number = 0</text>
+    <text x="94" y="1390" class="small">+ constructor()  ·  + procesarAsistente(asistente: MAsistente): void  ·  + totalRecaudado(): number</text>
+    <text x="94" y="1415" class="small">+ promedioCosplayers(): number  ·  + totalTicketsSorteo(): number</text>
+  </g>
+
+  <rect x="70" y="1461" width="800" height="251" rx="12" fill="#f2fbf5" stroke="#81d79f" stroke-width="2"/>
+  <text x="94" y="1494" class="label green">POLIMORFISMO · MConvencion.procesarAsistente(asistente: MAsistente)</text>
+  <path d="M94 1508h750" stroke="#b2e8c1"/>
+  <text x="95" y="1536" class="mono">acRecaudado += asistente.pago</text>
+  <text x="95" y="1564" class="mono">acTicketsSorteo += asistente.ticketsSorteo()</text>
+  <text x="95" y="1595" class="small">La misma referencia MAsistente ejecuta el getter/método redefinido</text>
+  <text x="95" y="1615" class="small">por la clase concreta (MVisitante o MCosplayer).</text>
+  <text x="95" y="1650" class="mono">si asistente.tipo === "Cosplayer":</text>
+  <text x="119" y="1676" class="mono">acPagoCosplayers += asistente.pago; cntCosplayers++</text>
+  <text x="95" y="1700" class="tiny muted">promedioCosplayers(): si cntCosplayers &gt; 0 retorna acPagoCosplayers / cntCosplayers, sino 0.</text>
+
+  <rect x="890" y="1461" width="440" height="251" rx="12" fill="#f7f9fc" stroke="#bdcadd"/>
+  <text x="914" y="1494" class="label">CÁLCULOS DE LA MUESTRA</text>
+  <path d="M914 1508h392" stroke="#d4deea"/>
+  <text x="914" y="1537" class="small">Recaudación: 4.50 + 10 + 6 + 8</text>
+  <text x="1306" y="1537" text-anchor="end" class="small green" font-weight="700">= $28.50</text>
+  <text x="914" y="1570" class="small">Promedio Cosplayers: (4.50 + 6) / 2</text>
+  <text x="1306" y="1570" text-anchor="end" class="small green" font-weight="700">= $5.25</text>
+  <text x="914" y="1603" class="small">Tickets: 6 + 1 + 4 + 3</text>
+  <text x="1306" y="1603" text-anchor="end" class="small green" font-weight="700">= 14</text>
+  <text x="914" y="1650" class="small muted">El promedio es 0 cuando no hay</text>
+  <text x="914" y="1671" class="small muted">Cosplayers registrados.</text>
+
+  <rect x="70" y="1730" width="1260" height="177" rx="12" fill="#f7f9fc" stroke="#bdcadd"/>
+  <text x="94" y="1763" class="label">FLUJO DE CONTROL E INTERFAZ</text>
+  <path d="M94 1777h1212" stroke="#d4deea"/>
+  <text x="94" y="1806" class="small">1. CAsistente selecciona Visitante/Cosplayer y crea el subtipo con sus condiciones.</text>
+  <text x="94" y="1832" class="small">2. CConvencion entrega cada objeto como MAsistente a MConvencion y actualiza el reporte.</text>
+  <text x="94" y="1858" class="small">3. Las vistas muestran pago, total recaudado, promedio de Cosplayers y tickets acumulados.</text>
+  <text x="94" y="1884" class="small muted">Interfaces disponibles: HTML plano y Bootstrap. El modelo calcula precios y tickets por subtipo.</text>
+  <text x="70" y="1943" class="tiny muted">Análisis derivado de las clases y reglas implementadas en src/models y src/controllers.</text>
+  <text x="1330" y="1943" text-anchor="end" class="tiny muted">Programación Orientada a Objetos · Polimorfismo</text>
+</svg>
